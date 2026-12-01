@@ -1,0 +1,27 @@
+# Build output and compiled binaries
+build/
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Generated word dataset (~94 MB; regenerate with generador)
+palabras.txt
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDEs & Editors
+.vscode/
+.vs/
+.idea/
+*.swp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
